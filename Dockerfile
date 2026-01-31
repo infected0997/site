@@ -1,5 +1,5 @@
 # Usa a imagem oficial do PHP com Apache
-FROM php:8.2-apache
+FROM php:8.5.3RC1-apache
 
 # Define o diretório de trabalho no container
 WORKDIR /var/www/html
